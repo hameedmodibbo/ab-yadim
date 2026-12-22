@@ -20,7 +20,7 @@ Phone, WhatsApp number, location and SMEDAN ID are in `js/whatsapp.js` (for enqu
 - Real product list, prices, brands, sizes and product photos
 - Logo (a temporary text logo is used)
 - Confirmed business hours (currently shown as "not confirmed")
-- Real domain: replace `https://www.example.com/` in the `<link rel="canonical">` and `og:url` tags, and add an `og:image`
+- Social sharing image: add an `og:image` after a real business or product photo is supplied
 - Photos of the shop, if wanted
 
 ## Notes
