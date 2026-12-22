@@ -1,0 +1,32 @@
+/* Product catalogue: filters, search and cards */
+.filters{display:grid;gap:1rem;margin-bottom:1.5rem}
+.search-field label{display:block;font-weight:700;color:var(--green-dark);margin-bottom:.35rem}
+.search-field input{width:100%;min-height:48px;padding:.6rem .9rem;font:inherit;color:var(--text);background:#fff;border:2px solid var(--border);border-radius:var(--radius)}
+.search-field input:focus-visible{border-color:var(--green)}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{min-height:44px;padding:.45rem 1rem;font:inherit;font-weight:600;color:var(--green-dark);background:#fff;border:2px solid var(--border);border-radius:999px;cursor:pointer}
+.chip:hover{border-color:var(--green)}
+.chip[aria-pressed="true"]{background:var(--green);border-color:var(--green);color:#fff}
+.chip[aria-pressed="true"]::before{content:"\2713\00a0"}
+.result-count{color:var(--muted);margin:0 0 1rem}
+
+.product-grid{display:grid;grid-template-columns:1fr;gap:1rem;list-style:none;margin:0;padding:0}
+.product-card{display:flex;flex-direction:column;height:100%;background:#fff;border:1px solid var(--border);border-radius:var(--radius);overflow:hidden}
+.product-media{position:relative}
+.product-media img{width:100%;aspect-ratio:4/3;object-fit:cover;background:var(--green-light)}
+.badge{position:absolute;left:.6rem;top:.6rem;padding:.2rem .6rem;background:#fff;color:var(--green-dark);border:1px solid var(--green-dark);border-radius:999px;font-size:.78rem;font-weight:700}
+.product-body{display:flex;flex-direction:column;flex:1;padding:1rem}
+.product-cat{margin:0 0 .2rem;font-size:.85rem;font-weight:700;color:var(--green)}
+.product-name{margin-bottom:.4em}
+.product-desc{color:var(--muted);font-size:.95rem;flex:1}
+.product-price{margin:0 0 .9rem;font-weight:700;color:var(--green-dark);font-size:1.1rem}
+.product-price.is-missing{font-size:.95rem;color:var(--muted);font-weight:600}
+.btn-block{width:100%}
+
+.empty-state{padding:2rem 1.25rem;text-align:center;background:var(--green-light);border:1px dashed var(--green);border-radius:var(--radius)}
+.empty-state[hidden]{display:none}
+.empty-state h2{font-size:1.3rem}
+
+@media (min-width:480px){.product-grid{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:760px){.filters{grid-template-columns:minmax(0,22rem) 1fr;align-items:end}.product-grid{gap:1.25rem}}
+@media (min-width:960px){.product-grid{grid-template-columns:repeat(3,1fr)}.product-grid.is-featured{grid-template-columns:repeat(4,1fr)}}
